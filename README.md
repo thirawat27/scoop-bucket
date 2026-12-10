@@ -15,7 +15,7 @@ scoop bucket add thirawat27 https://github.com/thirawat27/scoop-bucket
 | App | Install | What it is |
 | --- | --- | --- |
 | [CHAMP](https://github.com/thirawat27/CHAMP) | `scoop install thirawat27/champ` | Local PHP web development stack (Caddy, PHP-FPM, MySQL or PostgreSQL). Its data lives in Scoop's persist folder, so updates and reinstalls keep it. |
-| [QBNex](https://github.com/thirawat27/QBNex) | `scoop install thirawat27/qbnex` | QBasic and QB64 compatible compiler and toolchain written in Rust (`qb`, `qbnex`, formatter, language server, debug adapter). |
+| [QBNex](https://github.com/thirawat27/QBNex) | `scoop install thirawat27/qbnex` | QBasic and QB64 compatible compiler and toolchain written in Rust (`qb`, `qbnex`, formatter, language server, debug adapter, and the package manager `qbit`). |
 
 Update with `scoop update <app>`, or `scoop update *` for everything.
 
